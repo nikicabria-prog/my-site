@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>КиноПоиск: Каталог фильмов</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <a href="#" class="logo">🎬 КиноПоиск</a>
+            <nav class="nav">
+                <a href="#about">О проекте</a>
+                <a href="#catalog">Каталог</a>
+                <a href="#reviews">Отзывы</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+            <button id="theme-toggle" class="theme-toggle" aria-label="Переключить тему">
+                🌓
+            </button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Лучшие фильмы для вас</h1>
+            <p>Огромный выбор жанров: от классики до новинок. Смотрите с удовольствием!</p>
+            <a href="#catalog" class="btn-cta">Перейти к каталогу</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Почему мы?</h2>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <span>🎥</span>
+                    <h3>Большой выбор</h3>
+                    <p>Тысячи фильмов на любой вкус и настроение.</p>
+                </div>
+                <div class="advantage-card">
+                    <span>🍿</span>
+                    <h3>Удобный поиск</h3>
+                    <p>Быстро находите то, что хотите посмотреть.</p>
+                </div>
+                <div class="advantage-card">
+                    <span>🔒</span>
+                    <h3>Безопасность</h3>
+                    <p>Ваши данные и предпочтения в полной безопасности.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="catalog" class="catalog">
+        <div class="container">
+            <h2>Каталог фильмов</h2>
+            <div class="movies-grid" id="movies-grid"></div>
+            <button id="load-more-btn" class="btn-load-more">Показать еще</button>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Связаться с нами</h2>
+            <form id="contact-form" novalidate>
+                <input type="text" id="name" name="name" placeholder="Ваше имя" required minlength="2">
+                <input type="email" id="email" name="email" placeholder="Ваш email" required>
+                <textarea id="message" name="message" placeholder="Ваше сообщение" required minlength="10"></textarea>
+                <button type="submit" class="btn-submit">Отправить</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 КиноПоиск. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
